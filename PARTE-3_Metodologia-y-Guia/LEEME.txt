@@ -1,0 +1,49 @@
+﻿PARTE 3 · Metodología y guía de reciclaje — EcoClasifica (SENATI)
+============================================================
+
+Qué agrega esta parte:
+  * Sección Metodología: dataset MINAM, 6 pasos de limpieza, 33 subtipos → 6 clases y
+    cómo los datos justifican el diseño del clasificador.
+  * Sección Guía de reciclaje: los 4 contenedores de la NTP 900.058 (ámbito municipal),
+    consejos por clase y errores frecuentes.
+
+Repositorio: https://github.com/Practicas-hub/ecoclasifica
+Página publicada: https://ecoclasifica-lime.vercel.app
+
+PASOS (una sola vez, en tu computadora)
+---------------------------------------
+1. Pide que te agreguen como colaborador del repositorio en GitHub
+   (Settings > Collaborators) y acepta la invitación que llega a tu correo.
+
+2. Descarga el proyecto (o actualízalo si ya lo tienes):
+       git clone https://github.com/Practicas-hub/ecoclasifica.git
+       cd ecoclasifica
+   Si ya lo tenías:
+       cd ecoclasifica
+       git pull
+
+3. Copia TODO lo que hay dentro de la carpeta "archivos" de este ZIP dentro de la
+   carpeta "ecoclasifica" (respeta las subcarpetas; si pregunta, acepta reemplazar).
+
+4. Pruébalo:
+       npm install
+       npm run dev
+   Abre http://localhost:5173 : tu sección aparece sola en la página y en el menú.
+
+5. Sube tu parte (un solo commit):
+       git add -A
+       git commit -m "feat: parte 3 - metodología y guía de reciclaje NTP 900.058"
+       git push
+
+   Si "git push" dice "rejected" (otro compañero subió antes):
+       git pull --rebase
+       git push
+
+Al hacer push, Vercel vuelve a publicar la página con tu parte incluida.
+Las partes 2, 3 y 4 no tocan los mismos archivos: se pueden subir en cualquier orden.
+
+Archivos de esta parte (4):
+  - src/components/layout/GuideSection.jsx
+  - src/components/layout/MethodologySection.jsx
+  - src/sections/guia.jsx
+  - src/sections/metodologia.jsx
